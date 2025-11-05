@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+
+  <!-- ✅ Etiqueta añadida para hacer la página responsive -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Feliz Cumpleaños Daleska</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- 🌟 Ajuste responsive agregado -->
+  <style>
+    html, body {
+      width: 100%;
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden; /* evita desplazamiento lateral */
+    }
+
+    img {
+      max-width: 100%;
+      height: auto;
+    }
+
+    .tarjeta {
+      width: 100%;
+      max-width: 1000px;
+      margin: 0 auto;
+      padding: 10px;
+      box-sizing: border-box;
+    }
+
+    @media screen and (max-width: 768px) {
+      .contenido {
+        display: flex;
+        flex-direction: column !important;
+        align-items: center !important;
+        text-align: center;
+      }
+
+      .snoopy, .flores {
+        width: 100% !important;
+      }
+
+      h1, h2 {
+        font-size: 2rem !important;
+      }
+    }
+
+    @media screen and (max-width: 480px) {
+      h1, h2 {
+        font-size: 1.6rem !important;
+      }
+
+      .dedicatoria {
+        font-size: 1rem !important;
+      }
+
+      button {
+        font-size: 1rem !important;
+        padding: 8px 14px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <div class="fondo-estrellas"></div>
+
+  <div class="tarjeta fade-in">
+    <h1 class="feliz">Feliz</h1>
+    <h2 class="cumple">CUMPLEAÑOS</h2> <br><br><br>
+
+    <div class="contenido">
+      <div class="snoopy">
+        <img src="snoopy.png" alt="Snoopy" class="snoopy-img"><br><br>
+        <div class="pastel">
+          <img src="pastel.png" alt="Pastel" class="pastel-img"><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+        </div>
+
+        <div class="globos">
+          <span>D</span>
+          <span>A</span>
+          <span>L</span>
+          <span>E</span>
+          <span>S</span>
+          <span>K</span>
+          <span>A</span>
+        </div>
+      </div>
+
+      <div class="flores">
+        <img src="flores.png" alt="Flores" class="flores-img">
+      </div>
+    </div>
+
+    <p class="dedicatoria">Te lo dedico :)</p>
+
+    <button id="musica-btn">🎵 Reproducir</button>
+    <audio id="musica" src="auidoojitosde miel.mp3"></audio>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
